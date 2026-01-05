@@ -1,0 +1,12 @@
+tensorflow==2.15.0
+mediapipe==0.10.20
+opencv-python
+opencv-contrib-python
+streamlit
+streamlit-webrtc
+pyttsx3
+numpy
+pandas
+scikit-learn
+av
+protobuf<5
